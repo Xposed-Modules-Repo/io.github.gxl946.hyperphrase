@@ -27,13 +27,3 @@
 3. 作用域勾选「超级小爱输入法」和「系统常用语」。
 4. 强制停止超级小爱输入法后重新唤起键盘。
 5. 打开模块可以管理常用语和输入码。
-
-## 源码
-
-源码仓库：<https://github.com/gxl946/HyperPhrase>
-
-## 说明
-
-- 模块包名：`io.github.gxl946.hyperphrase`
-- 作者：沮授大人（<https://www.coolapk.com/u/3044418>）
-- 更新地址：<https://github.com/gxl946/HyperPhrase>
